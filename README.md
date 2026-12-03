@@ -2,7 +2,11 @@
 
 Dashboard **Google Cloud + Microsoft Azure** in un unico file HTML, utilizzabile localmente su Windows 11 (e altri browser desktop) senza server web locale, installazione o credenziali dei cloud provider.
 
-## Dashboard — versione 3.1.10
+## Dashboard — versione 3.1.11
+
+**[Scarica il file HTML v3.1.11](dashboard/cloud_service_monitor_multicloud_v3_1_11.html)** — correzione dei selettori mensili; almeno 12 mesi consecutivi, anche senza incidenti. La copertura storica della fonte non è certificata. Collaudo manuale da completare.
+
+## Baseline approvata — versione 3.1.10
 
 **Baseline stabile approvata il 16 novembre 2026**, dopo collaudo funzionale confermato dall'utilizzatore. Vedi [note di rilascio e accettazione](docs/RELEASE_v3.1.10.md). La versione HTML resta congelata; le correzioni future utilizzeranno nuovi file versionati.
 
