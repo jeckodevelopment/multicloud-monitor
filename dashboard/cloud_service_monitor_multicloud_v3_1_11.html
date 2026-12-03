@@ -928,6 +928,7 @@ const scrub=body.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();const txt=(t
 const ita=/\bitaly north\b|\bitalynorth\b/.test(txt);const ger=/\bgermany west central\b|\bgermanywestcentral\b|\bfrankfurt\b|\bfrancoforte\b/.test(txt);
 return {id:guid,title:t||'Evento Azure',description:scrub.slice(0,7000),link:/^https:\/\//i.test(link)?link:'',when:isNaN(Date.parse(when))?'':new Date(when).toISOString(),italy:ita,germany:ger};}).filter(x=>x.title)}
 function merge(newItems){const m=new Map(items.map(x=>[x.id,x]));for(const item of newItems){m.set(item.id,item)}items=[...m.values()].sort((a,b)=>(b.when||'').localeCompare(a.when||''));latest=new Date().toISOString();save();render();el('azStatus').textContent=`${newItems.length} voci elaborate`}
+function calendarMonths(today, observed){const earliest=observed.filter(m=>/^\d{4}-(0[1-9]|1[0-2])$/.test(m)&&m<=today).sort()[0];const [y,n]=today.split('-').map(Number);const floor=new Date(Date.UTC(y,n-12,1)).toISOString().slice(0,7);const first=earliest&&earliest<floor?earliest:floor;const months=[];for(let m=today;m>=first;){months.push(m);const [year,month]=m.split('-').map(Number);m=new Date(Date.UTC(year,month-2,1)).toISOString().slice(0,7)}return months}
 function months(){
  const current=el('azMonth').value;
  const list=calendarMonths(new Date().toISOString().slice(0,7),items.map(x=>(x.when||'').slice(0,7)));
