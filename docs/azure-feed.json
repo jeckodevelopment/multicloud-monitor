@@ -1,8 +1,8 @@
 {
   "format": "azure-feed-v1",
   "source": "https://rssfeed.azure.status.microsoft/en-us/status/feed/",
-  "latest": "2026-12-31T15:15:19Z",
-  "fetched_at": "2026-12-31T15:15:19Z",
+  "latest": "2027-01-02T14:25:58Z",
+  "fetched_at": "2027-01-02T14:25:58Z",
   "latest_feed_count": 0,
   "feed_status": "ok_empty",
   "history_status": "ok",
